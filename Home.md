@@ -1,5 +1,5 @@
 GL02_BTP_logiciel
-Réponse au cahier des charges
+# Réponse au cahier des charges
 
 Ni de grammaire régulière, ni de spécifications algébriques sont présentes, nous nous sommes donc adaptés
 
@@ -32,7 +32,7 @@ Afin d'utiliser le fichier caporal
 sur votre invite de commande dans le dossier du projet :
 
 npm install caporal
-Données fournies
+# Données fournies
 
 Les données du sujet B sont fournies
 
@@ -41,6 +41,6 @@ Un dossier exam est fourni, il contient des fichiers gift, il permet de tester l
 Deux fichiers gift sont déjà disponibles en dehors du dossier exam
 
 Un fichier txt est fourni afin de réaliser une simulation à partir de réponses fournies
-Document de recette :
+# Document de recette :
 
 [Lien du google doc](https://docs.google.com/document/d/1yOD7uhVdPGeEd10n_K5NKPxPIvq6J2dLdRVHwqWv7jk/edit?usp=sharing)
